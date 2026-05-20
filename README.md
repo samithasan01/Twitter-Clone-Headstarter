@@ -1,4 +1,4 @@
-This project was build by Tauhidur Anjan and Samit Hasan. 
+This project was built by Tauhidur Anjan and Samit Hasan. 
 Contact emails: tauhidur@bufdalo.edu, samithasan01@gmail.com 
 # Getting Started with Create React App
 
